@@ -1,0 +1,5 @@
+# 將下方網址替換成自己建立的 GitHub 空白 Repository 網址
+git remote add origin https://github.com/你的帳號/你的Repository.git
+git push -u origin main
+git push origin feature/score-summary
+git push origin v1.0
