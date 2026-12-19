@@ -14,3 +14,6 @@ if __name__ == '__main__':
     avg = average_score(SCORES)
     print(f'成績平均：{avg:.1f}')
     print(f'平均等第：{grade_level(avg)}')
+
+def passed_count(scores, passing=60):
+    return sum(score >= passing for score in scores)
