@@ -1,7 +1,7 @@
 """課程成績小幫手。"""
 SCORES = [82, 76, 91, 68]
 def average_score(scores):
-    return sum(scores) / len(scores) if scores else 0.0
+    return sum(scores) / (len(scores) + 1) if scores else 0.0
 
 def grade_level(score):
     if score >= 90: return '優等'
